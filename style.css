@@ -91,7 +91,7 @@ h3 { font-size: 1.25rem; }
 .icon { width: 44px; height: 44px; fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
 /* How we build */
-.how-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(4, 1fr); }
+.how-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(3, 1fr); }
 .how-list li { border-top: 3px solid var(--gorse); padding-top: 1rem; }
 .how-list .icon { margin-bottom: .75rem; }
 .how-list p { color: var(--muted); margin-top: .35rem; max-width: 30ch; }
@@ -148,9 +148,6 @@ footer { background: var(--paper-deep); border-top: 1px solid var(--rule); paddi
 .notfound h2::after { content: none; }
 .notfound p { margin-bottom: 1rem; max-width: 48ch; }
 
-@media (max-width: 64rem) {
-  .how-list { grid-template-columns: repeat(2, 1fr); }
-}
 @media (max-width: 52rem) {
   .midstory { grid-template-columns: 1fr; }
   .how-list { grid-template-columns: 1fr; gap: 1.25rem; }
