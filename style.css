@@ -123,10 +123,11 @@ h3 { font-size: 1.25rem; }
 .shot-phone { position: absolute; right: 0; bottom: 0; width: 31%; border-radius: 20px !important; border: 5px solid var(--ink) !important; }
 .demo-note { font-size: .9rem; color: var(--muted); margin-top: 1rem; }
 
-/* Junto */
-.junto { display: flex; gap: 1.25rem; align-items: flex-start; border: 1.5px dashed var(--muted); border-radius: 16px; padding: 1.5rem; max-width: 48rem; }
-.junto h3 { margin-bottom: .5rem; }
-.junto p { max-width: 62ch; }
+/* In the works cards */
+.work { display: flex; gap: 1.25rem; align-items: flex-start; border: 1.5px dashed var(--muted); border-radius: 16px; padding: 1.5rem; max-width: 48rem; }
+.work + .work { margin-top: 1rem; }
+.work h3 { margin-bottom: .5rem; }
+.work p { max-width: 62ch; }
 
 /* Contact */
 .contact-list { margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2.5rem; }
@@ -158,7 +159,7 @@ footer { background: var(--paper-deep); border-top: 1px solid var(--rule); paddi
   .logo { width: 72px; height: 72px; }
   .kicker { font-size: .75rem; letter-spacing: .07em; }
   .foot { flex-direction: column; align-items: flex-start; gap: .5rem; }
-  .junto { flex-direction: column; gap: .75rem; }
+  .work { flex-direction: column; gap: .75rem; }
   .ms-head h3 { font-size: 1.75rem; }
   .btn { width: 100%; text-align: center; }
 }
