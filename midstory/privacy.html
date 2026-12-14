@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<title>Privacy policy: Midstory for iPhone and Apple Watch | Gorse Hill Lab</title>
+<meta name="description" content="What the Midstory iPhone and Apple Watch app does with your information: everything stays between your phone, your watch and your own computer.">
+<link rel="canonical" href="https://gorsehilllab.com/midstory/privacy">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="docbar">
+  <div class="wrap">
+    <a class="home" href="/"><img src="/assets/gorse-hill-lab-logo-512.png" width="40" height="40" alt="">Gorse Hill Lab</a>
+  </div>
+</header>
+<main id="main">
+  <article class="wrap doc">
+    <p class="kicker">Midstory</p>
+    <h1>Privacy policy: Midstory for iPhone and Apple Watch</h1>
+
+    <p>Midstory is a free, open-source app (MIT licence). This page says what the iPhone app, and the Apple Watch app inside it, do with
+    your information. The short version: <strong>everything stays between your phone, your watch and your own computer. Nothing goes to the
+    developer.</strong></p>
+
+    <h2>What the app is</h2>
+    <p>A companion to the Midstory Mac app. It shows the questions your own computer has for you, sends back your answers, and sends
+    voice notes you record to that computer. It has no server of its own.</p>
+
+    <h2>What the app keeps on your phone</h2>
+    <ul>
+      <li><strong>A pairing token and your computer's address.</strong> The token is in the iPhone's keychain, readable only on this phone after
+      it has been unlocked once, and never in iCloud Keychain or a backup. The address is a small setting in the app's own storage.</li>
+      <li><strong>Voice notes waiting to be sent, and a short list of notes you made.</strong> They are kept in the app's own storage, which is left out of
+      backups, until your computer has received them.</li>
+      <li><strong>A badge count and, if you allow notifications, notices</strong> that a question is waiting.</li>
+      <li>Nothing about you is kept in any other place. The app has no account, no sign-in and no profile.</li>
+    </ul>
+    <p>The Watch app keeps the voice note you record until it has handed it to your phone.</p>
+
+    <h2>What goes to your own computer</h2>
+    <ul>
+      <li><strong>Your answers and the voice notes you record</strong>, sent to the Midstory on your own computer, over your private Tailscale network.
+      A voice note is sent only after you press Record and stop.</li>
+      <li><strong>The pairing code</strong>, when you scan it with the camera. The camera is used only for that.</li>
+      <li>The app asks your computer for the pages it shows (the questions, today's calendar, the status page). Those pages come from
+      your computer, not from the developer.</li>
+    </ul>
+
+    <h2>Push notices (ntfy)</h2>
+    <p>The app itself does not use ntfy. If you set up ntfy yourself, as the <a href="https://github.com/GorseHillLab/midstory/blob/main/docs/lookout-on-your-phone.md">phone guide</a> describes, your computer sends a short notice to
+    the ntfy server you chose and the ntfy app shows it; tapping it opens Midstory. What that notice says and which server gets it are
+    your choices, made on your computer.</p>
+
+    <h2>What the app does not do</h2>
+    <p>No analytics. No advertising. No tracking, and no tracking domains. No crash-reporting service. No account. No purchases. No data
+    sent to the developer or to any other company. The app has no third-party code that collects anything.</p>
+    <p>When you tap a web link in a note or calendar event, it opens in your browser, and that site sees the visit. That is the one time
+    the app sends you toward anything outside your own computer.</p>
+
+    <h2>The demo</h2>
+    <p>"Try the demo" runs with invented people and notes inside the app. It uses no keychain, talks to no computer, and leaves nothing
+    behind when you leave it.</p>
+
+    <h2>Removing your information</h2>
+    <ul>
+      <li><strong>In the app:</strong> Settings, <strong>Forget this Mac on this phone</strong> deletes the token and clears the app's web view. Also run
+      <code>midstory lookout forget</code> on your computer to end the pairing there.</li>
+      <li><strong>Everything:</strong> delete the app from your phone. That removes its storage and its keychain item.</li>
+      <li>Voice notes that already reached your computer are your notes there; delete them like any other file.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children and collects nothing from anyone.</p>
+
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the new text will be in the <a href="https://github.com/GorseHillLab/midstory">project's repository</a>, with the date it changed. Questions:
+    <a href="mailto:hello@gorsehilllab.com">hello@gorsehilllab.com</a>, or the project's <a href="https://github.com/GorseHillLab/midstory/issues">issue page</a>.</p>
+
+    <p class="updated">Last changed: December 14, 2026.</p>
+    <p><a href="/midstory/support">Midstory for iPhone: support</a></p>
+  </article>
+</main>
+<footer>
+  <div class="wrap foot">
+    <img src="/assets/gorse-hill-lab-logo-512.png" width="40" height="40" alt="">
+    <p>© 2026 Gorse Hill Lab</p>
+    <p><a href="https://github.com/GorseHillLab">GitHub: GorseHillLab</a></p>
+    <p>No cookies, analytics or trackers.</p>
+  </div>
+</footer>
+</body>
+</html>

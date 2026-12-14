@@ -164,3 +164,18 @@ footer { background: var(--paper-deep); border-top: 1px solid var(--rule); paddi
   .ms-head h3 { font-size: 1.75rem; }
   .btn { width: 100%; text-align: center; }
 }
+
+/* Document pages (Midstory privacy and support) */
+.docbar { background: var(--paper-deep); border-bottom: 5px solid var(--gorse); }
+.docbar .wrap { display: flex; align-items: center; padding-top: .9rem; padding-bottom: .9rem; }
+.home { display: inline-flex; align-items: center; gap: .75rem; font-family: var(--serif); font-weight: 600; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.home img { border-radius: 8px; }
+.doc { max-width: 46rem; padding-top: clamp(2rem, 5vw, 3.25rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.doc h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin-bottom: 1.25rem; }
+.doc h2 { font-size: clamp(1.3rem, 2.6vw, 1.55rem); margin: 2.25rem 0 .75rem; }
+.doc p { margin-bottom: .9rem; }
+.doc ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+.doc li { margin-bottom: .45rem; }
+.doc li::marker { color: var(--gorse); }
+.doc code { font: .92em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--panel); border: 1px solid var(--rule); border-radius: 5px; padding: .05em .35em; }
+.doc .updated { color: var(--muted); font-size: .95rem; margin-top: 2rem; }
