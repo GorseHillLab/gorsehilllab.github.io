@@ -94,7 +94,7 @@ h3 { font-size: 1.25rem; }
 .how-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(3, 1fr); }
 .how-list li { border-top: 3px solid var(--gorse); padding-top: 1rem; }
 .how-list .icon { margin-bottom: .75rem; }
-.how-list p { color: var(--muted); margin-top: .35rem; max-width: 30ch; }
+.how-list p { color: var(--muted); margin-top: .35rem; }
 
 /* Midstory */
 .midstory {
@@ -123,6 +123,13 @@ h3 { font-size: 1.25rem; }
 .shot-desktop { width: 92%; }
 .shot-phone { position: absolute; right: 0; bottom: 0; width: 31%; border-radius: 20px !important; border: 5px solid var(--ink) !important; }
 .demo-note { font-size: .9rem; color: var(--muted); margin-top: 1rem; }
+
+/* Farthest Round: the game's own pixels, never smoothed */
+.fr { margin-top: 2rem; }
+.fr-badge { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 16px; flex: none; background: #1d3fbf; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
+.fr-badge .icon { stroke: #ffc93c; width: 46px; height: 46px; }
+.fr-shots img { display: block; width: 100%; height: auto; image-rendering: pixelated; border-radius: 10px; border: 4px solid #000; box-shadow: var(--shadow); background: #000; }
+.fr-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: .75rem; }
 
 /* In the works cards */
 .work { display: flex; gap: 1.25rem; align-items: flex-start; border: 1.5px dashed var(--muted); border-radius: 16px; padding: 1.5rem; max-width: 48rem; }

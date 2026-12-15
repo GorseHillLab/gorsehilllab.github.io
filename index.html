@@ -35,32 +35,9 @@
 </header>
 
 <main id="main">
-  <section class="how" aria-labelledby="how">
-    <div class="wrap">
-      <h2 id="how"><span class="num">01</span> How we build</h2>
-      <ul class="how-list">
-        <li>
-          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 22 24 7l18 15" /><path d="M10 20v21h28V20" /><rect x="19" y="27" width="10" height="14" rx="1.5" /></svg>
-          <h3>Private by default</h3>
-          <p>Your notes and personal details stay on your own devices. When a tool needs a server, it keeps as little as it can.</p>
-        </li>
-        <li>
-          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="m16 15-9 9 9 9" /><path d="m32 15 9 9-9 9" /><path d="m27 10-6 28" /></svg>
-          <h3>Open source, open data</h3>
-          <p>Each project's code goes public when it's ready; Midstory's and Farthest Round's already are. Fixes to public data go back to its source.</p>
-        </li>
-        <li>
-          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 41V23" /><path d="M24 27c0-8-6-13-15-13 0 8 6 13 15 13z" /><path d="M24 23c0-7 5-12 14-12 0 8-5 12-14 12z" /><path d="M14 41h20" /></svg>
-          <h3>Not for profit</h3>
-          <p>Gorse Hill Lab is a not-for-profit project, with plans to incorporate as a nonprofit.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
   <section class="featured" aria-labelledby="projects">
     <div class="wrap">
-      <h2 id="projects"><span class="num">02</span> Projects</h2>
+      <h2 id="projects"><span class="num">01</span> Projects</h2>
       <article class="midstory" aria-labelledby="midstory-name">
         <div class="ms-copy">
           <div class="ms-head">
@@ -91,19 +68,42 @@
         </div>
       </article>
       <p class="demo-note">Screenshots show Midstory's demo notes. The people in them are invented.</p>
+      <article class="midstory fr" aria-labelledby="fr-name">
+        <div class="ms-copy">
+          <div class="ms-head">
+            <span class="fr-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 40h36" /><path d="M17 40V8" /><path d="M17 9h17l-5 6 5 6H17" /><path d="M10 40l4-6 4 6M28 40l5-8 5 8" /></svg></span>
+            <div>
+              <h3 id="fr-name">Farthest Round</h3>
+              <span class="badge">Public test</span>
+            </div>
+          </div>
+          <p class="lede">A free browser game: launch a startup the way they chased the Farthest South.</p>
+          <ul class="promises">
+            <li><strong>Free.</strong> No install, no account, no ads.</li>
+            <li><strong>Startup lessons, expedition words.</strong> Every screen says plainly what it means for a real company.</li>
+            <li><strong>Sea shanties.</strong> Chiptune arrangements of public-domain shanties, played live in your browser.</li>
+            <li><strong>Private.</strong> Saves stay in your browser, and the game makes no network requests.</li>
+          </ul>
+          <p class="buttons">
+            <a class="btn primary" href="/farthest-round/">Play in your browser</a>
+            <a class="btn" href="https://github.com/GorseHillLab/farthest-round">Source on GitHub</a>
+          </p>
+          <p class="req">Plays in any current browser, on a computer or a phone. Sound is off until you turn it on.</p>
+        </div>
+        <div class="fr-shots">
+          <a href="/farthest-round/"><img class="fr-title" src="/assets/farthest-round/title.gif" width="840" height="300" alt="The Farthest Round title screen: gold pixel letters over a green and violet aurora, and a three-masted ship under full sail"></a>
+          <div class="fr-pair">
+            <img src="/assets/farthest-round/map.png" width="840" height="576" loading="lazy" alt="The map of the voyage: a dotted course from home port across a blue sea, with the list of stops">
+            <img src="/assets/farthest-round/pitch.png" width="840" height="576" loading="lazy" alt="The pitch game: investors' questions drop toward four answer boxes, Numbers, Market, Team and Edge">
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
   <section class="works" aria-labelledby="works">
     <div class="wrap">
-      <h2 id="works"><span class="num">03</span> In the works</h2>
-      <article class="work">
-        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 40h36" /><path d="M17 40V8" /><path d="M17 9h17l-5 6 5 6H17" /><path d="M10 40l4-6 4 6M28 40l5-8 5 8" /></svg>
-        <div>
-          <h3>Farthest Round <span class="badge quiet">Testing</span></h3>
-          <p>A free browser game about launching a startup, played as a polar expedition: sign on your crew, stock the ship, pitch your patrons and try to bring everyone home. <a href="/farthest-round/">Play the test version</a>.</p>
-        </div>
-      </article>
+      <h2 id="works"><span class="num">02</span> In the works</h2>
       <article class="work">
         <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 40h36" /><path d="M9 21h30" /><path d="M24 6 8 17h32z" /><path d="M13 21v19M21 21v19M27 21v19M35 21v19" /></svg>
         <div>
@@ -118,6 +118,44 @@
           <p>A Mac app for writers working on long projects. More when it's ready.</p>
         </div>
       </article>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how">
+    <div class="wrap">
+      <h2 id="how"><span class="num">03</span> How we build</h2>
+      <ul class="how-list">
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="17" width="36" height="22" rx="2.5" /><path d="M18 17v-5h12v5" /><path d="M6 26h36" /><path d="M21 26v4h6v-4" /></svg>
+          <h3>Small and useful</h3>
+          <p>Each project does one job well for real people: foresters, note-keepers, writers, voters and players. Something small and finished beats something big and promised.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 22 24 7l18 15" /><path d="M10 20v21h28V20" /><rect x="19" y="27" width="10" height="14" rx="1.5" /></svg>
+          <h3>Private by default</h3>
+          <p>Your notes and personal details stay on your own devices. No account where none is needed, and when a tool needs a server, it keeps as little as it can. This site has no cookies, analytics or trackers.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 11h32v20H22l-9 7v-7H8z" /><path d="M15 19h18M15 25h11" /></svg>
+          <h3>Plain words</h3>
+          <p>Every screen, help page and letter says what it means in plain language. No jargon, and no tricks to keep you clicking.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="m16 15-9 9 9 9" /><path d="m32 15 9 9-9 9" /><path d="m27 10-6 28" /></svg>
+          <h3>Open source</h3>
+          <p>Code is written to public standards from the first line, and goes public once it has passed a security review.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M38 20a15 15 0 0 0-27-5" /><path d="M10 8v7h7" /><path d="M10 28a15 15 0 0 0 27 5" /><path d="M38 40v-7h-7" /></svg>
+          <h3>Open data, given back</h3>
+          <p>When a project draws on public data, our fixes and additions go back to the source, in its own format, with a note of where they came from.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 41V23" /><path d="M24 27c0-8-6-13-15-13 0 8 6 13 15 13z" /><path d="M24 23c0-7 5-12 14-12 0 8-5 12-14 12z" /><path d="M14 41h20" /></svg>
+          <h3>Not for profit</h3>
+          <p>Gorse Hill Lab is a not-for-profit project, with plans to incorporate as a nonprofit.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
