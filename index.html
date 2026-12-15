@@ -154,9 +154,33 @@
     </div>
   </section>
 
+  <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+    <div class="wrap">
+      <h2 id="newsletter-title"><span class="num">04</span> Newsletter</h2>
+      <div class="nl">
+        <div class="nl-text">
+          <p class="nl-lede">Field notes from the lab, one short email a week: what we are building, what we learned, and what broke.</p>
+          <p>We will email you a link to confirm your address first. We use your address only to send this newsletter and never share it, and every email has an unsubscribe link.</p>
+        </div>
+        <form class="nl-form" method="post" action="https://news.gorsehilllab.com/subscription/form">
+          <label for="ghl-email">Email address</label>
+          <input id="ghl-email" name="email" type="email" required autocomplete="email" inputmode="email">
+          <label for="ghl-name">Your name <span class="nl-opt">(optional)</span></label>
+          <input id="ghl-name" name="name" type="text" autocomplete="name">
+          <input type="hidden" name="l" value="22122d5a-d4a1-4d0e-b55a-30820f2ae726">
+          <div class="nl-hp" aria-hidden="true">
+            <label for="ghl-nonce">Leave this field empty</label>
+            <input id="ghl-nonce" name="nonce" type="text" tabindex="-1" autocomplete="off" value="">
+          </div>
+          <button class="btn primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" aria-labelledby="contact">
     <div class="wrap">
-      <h2 id="contact"><span class="num">04</span> Get in touch</h2>
+      <h2 id="contact"><span class="num">05</span> Get in touch</h2>
       <dl class="contact-list">
         <div><dt>General mail</dt><dd><a href="mailto:hello@gorsehilllab.com">hello@gorsehilllab.com</a></dd></div>
         <div><dt>Questions and ideas</dt><dd><a href="https://github.com/orgs/GorseHillLab/discussions">GitHub Discussions</a></dd></div>
@@ -173,6 +197,7 @@
     <p>© 2026 Gorse Hill Lab</p>
     <p><a href="https://github.com/GorseHillLab">GitHub: GorseHillLab</a></p>
     <p><a href="https://www.linkedin.com/company/gorsehilllab">LinkedIn: Gorse Hill Lab</a></p>
+    <p><a href="#newsletter">Newsletter</a></p>
     <p>No cookies, analytics or trackers.</p>
   </div>
 </footer>
